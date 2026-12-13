@@ -5,8 +5,8 @@
     "license": "All rights reserved",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Isaaclindo123/IsaHtaEdge/releases/download/1.1-IH1/IsaHtaEdge1.1win64.zip",
-            "hash": "sha256:bd89ff3cbac0d2f4e4339299a192a9e18d3e390c354f32b408e89c949abd98d2"
+            "url": "https://github.com/Isaaclindo123/IsaHtaEdge/releases/download/1.1-IH1/IsaHtaEdge2.0win64.zip",
+            "hash": "sha256:8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
         }
     },
     "bin": "IsaHtaEdge.exe",
